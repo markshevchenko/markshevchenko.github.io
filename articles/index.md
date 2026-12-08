@@ -6,6 +6,11 @@ title: Статьи
 # Статьи
 
 <div class="notice">
+  <h4><a href="writing-date-functions-in-go/">Пишем функции для работы с датой на Go</a></h4>
+  <p>Разбираемся с сокрытием реализации, инкапсуляцией и магическими формулами.</p>
+</div>
+
+<div class="notice">
   <h4><a href="vscode-in-nixos/">VS Code в NixOS</a></h4>
   <p>Можно ли настроить VS Code декларативно?</p>
 </div>
